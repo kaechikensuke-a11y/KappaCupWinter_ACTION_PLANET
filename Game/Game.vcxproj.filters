@@ -18,6 +18,21 @@
     <ClCompile Include="Jumpitem.cpp" />
     <ClCompile Include="GoastEnemy.cpp" />
     <ClCompile Include="ClearStar.cpp" />
+    <ClCompile Include="GameClear.cpp" />
+    <ClCompile Include="SecondGame.cpp" />
+    <ClCompile Include="SecondStage.cpp" />
+    <ClCompile Include="GameOver.cpp" />
+    <ClCompile Include="Enemy2.cpp" />
+    <ClCompile Include="HPBar.cpp" />
+    <ClCompile Include="LifeManager.cpp" />
+    <ClCompile Include="SecondClear.cpp" />
+    <ClCompile Include="SecondGameClear.cpp" />
+    <ClCompile Include="ThirdGame.cpp" />
+    <ClCompile Include="ThirdStage.cpp" />
+    <ClCompile Include="BossEnemy.cpp" />
+    <ClCompile Include="GoalDoor.cpp" />
+    <ClCompile Include="FinalClear.cpp" />
+    <ClCompile Include="Title.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="stdafx.h" />
@@ -31,5 +46,20 @@
     <ClInclude Include="Jumpitem.h" />
     <ClInclude Include="GoastEnemy.h" />
     <ClInclude Include="ClearStar.h" />
+    <ClInclude Include="GameClear.h" />
+    <ClInclude Include="SecondGame.h" />
+    <ClInclude Include="SecondStage.h" />
+    <ClInclude Include="GameOver.h" />
+    <ClInclude Include="Enemy2.h" />
+    <ClInclude Include="HPBar.h" />
+    <ClInclude Include="LifeManager.h" />
+    <ClInclude Include="SecondClear.h" />
+    <ClInclude Include="SecondGameClear.h" />
+    <ClInclude Include="ThirdGame.h" />
+    <ClInclude Include="ThirdStage.h" />
+    <ClInclude Include="BossEnemy.h" />
+    <ClInclude Include="GoalDoor.h" />
+    <ClInclude Include="FinalClear.h" />
+    <ClInclude Include="Title.h" />
   </ItemGroup>
 </Project>

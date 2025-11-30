@@ -27,9 +27,12 @@ namespace nsK2Engine {
     void SceneLight::Init()
     {
         // 太陽光
-        m_light.directionalLight[0].color.x = 1.2f;
-        m_light.directionalLight[0].color.y = 1.2f;
-        m_light.directionalLight[0].color.z = 1.2f;
+        //m_light.directionalLight[0].color.x = 1.2f;
+        //m_light.directionalLight[0].color.y = 1.2f;
+        //m_light.directionalLight[0].color.z = 1.2f;
+        m_light.directionalLight[0].color.x = 0.2f;
+        m_light.directionalLight[0].color.y = 0.2f;
+        m_light.directionalLight[0].color.z = 0.2f;
 
         m_light.directionalLight[0].direction.x = 1.0f;
         m_light.directionalLight[0].direction.y = -1.0f;
@@ -37,7 +40,7 @@ namespace nsK2Engine {
         m_light.directionalLight[0].direction.Normalize();
         m_light.directionalLight[0].castShadow = true;
 
-        //
+      
       /*  m_light.directionalLight[1].color.x = 1.0f;
         m_light.directionalLight[1].color.y = 1.0f;
         m_light.directionalLight[1].color.z = 1.0f;
@@ -61,13 +64,15 @@ namespace nsK2Engine {
         m_light.ambinetLight.x = 0.1f;
         m_light.ambinetLight.y = 0.1f;
         m_light.ambinetLight.z = 0.1f;
+
         m_light.eyePos = g_camera3D->GetPosition();
         m_light.numPointLight = 0;
 
         // 全てのポイントライトを未使用にする
         for (auto& pt : m_light.pointLights) {
             pt.UnUse();
-            pt.SetAffectPowParam(1.0f);
+            //pt.SetAffectPowParam(1.0f);
+            pt.SetAffectPowParam(0.5f);
             m_unusePointLightQueue.push_back(&pt);
         }
         // すべてのスポットライトを未使用にする。

@@ -1,11 +1,12 @@
 #pragma once
 class Player;
 class Game;
+class SecondGame;
 class Jumpitem:public IGameObject
 {
 public:
-	Jumpitem();
-	~Jumpitem();
+	Jumpitem(){}
+	~Jumpitem(){}
 
 	bool Start();
 	void Update();
@@ -13,10 +14,10 @@ public:
 	void Move();
 	void Rotation();
 
-	PhysicsStaticObject physicsStaticObject;
 	ModelRender         m_JumpRender;
 	Vector3             m_position;
 	Quaternion          m_rotation;
 	Player *            m_player;
 	Game   *            m_game;
+	SecondGame*         m_secondgame;
 };

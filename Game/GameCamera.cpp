@@ -12,10 +12,10 @@ bool GameCamera::Start()
 	//1000.0fはカメラの速度
 	//trueは地形と当たり判定を有効化
 	//5.0fはカメラの球体コリジョンの半径(地形との衝突判定に使う)
-	m_springCamera.Init(*g_camera3D, 1000.0f, true, 5.0f);	
+	//m_springCamera.Init(*g_camera3D, 1000.0f, true, 5.0f);	
 
-	//g_camera3D->SetNear(1.0f);
-	//g_camera3D->SetFar(15000.0f);
+	g_camera3D->SetNear(1.0f);
+	g_camera3D->SetFar(15000.0f);
 
 	return true;
 }
@@ -26,7 +26,7 @@ void GameCamera::Update()
 	target.y += 80.0f;
 
 	//カメラの向いている方向に20.0f分進んだ位置を計算
-	target += g_camera3D->GetForward() * 20.0f;
+	//target += g_camera3D->GetForward() * 20.0f;
 
 	Vector3 toCameraPosOld = m_toCameraPos;
 
@@ -49,7 +49,7 @@ void GameCamera::Update()
 	{
 		m_toCameraPos = toCameraPosOld;
 	}
-	else if (toPosDir.y > 0.8f)
+	else if (toPosDir.y > 0.5f)
 	{
 		m_toCameraPos = toCameraPosOld;
 	}
@@ -61,5 +61,5 @@ void GameCamera::Update()
 
 	//カメラの更新
 	//これがないとそもそもカメラの機能がなくなる
-	m_springCamera.Update();
+	//m_springCamera.Update();
 }
