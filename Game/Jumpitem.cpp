@@ -1,32 +1,27 @@
 #include "stdafx.h"
 #include "Jumpitem.h"
 #include "Game.h"
+#include "SecondGame.h"
 #include "Player.h"
+#include "sound/SoundEngine.h"
+#include "sound/SoundSource.h"
 
 namespace 
 {
-	const Vector3 FIRST_ITEM_POS = { 250.0f, 0.0f, 250.0f };
-	const float PICKUP_DISTANCE  = { 20.0f };
+	const Vector3 FIRST_ITEM_POS = { -2043.0f, 400.0f, -537.2f };
+	const float PICKUP_DISTANCE  = { 40.0f };
 	const float ROTATIONOBJECT   = { 10.0f };
 }
 
 
-Jumpitem::Jumpitem()
+bool Jumpitem::Start()
 {
-	m_JumpRender.Init("Assets/modelData/All.tkm");
+	m_JumpRender.Init("Assets/modelData/shoesItem.tkm");
+	g_soundEngine->ResistWaveFileBank(7, "Assets/sound/itemGet.wav");
 	m_position = FIRST_ITEM_POS;
 	m_JumpRender.SetPosition(m_position);
 	m_JumpRender.Update();
-	//physicsStaticObject.CreateFromModel(m_JumpRender.GetModel(), m_JumpRender.GetModel().GetWorldMatrix());
-}
 
-Jumpitem::~Jumpitem()
-{
-
-}
-
-bool Jumpitem::Start()
-{
 	m_player = FindGO<Player>("player");
 	return true;
 }
@@ -46,6 +41,9 @@ void Jumpitem::Update()
 	if (diff.Length() <= PICKUP_DISTANCE)
 	{
 		m_player->getJumpItem = true;
+		SoundSource* item = NewGO<SoundSource>(7);
+		item->Init(7);
+		item->Play(false);
 		DeleteGO(this);
 	}
 

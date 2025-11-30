@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup Label="ProjectConfigurations">
     <ProjectConfiguration Include="Debug|Win32">
@@ -224,30 +224,60 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="BackGround.cpp" />
+    <ClCompile Include="BossEnemy.cpp" />
     <ClCompile Include="ClearStar.cpp" />
+    <ClCompile Include="Enemy2.cpp" />
+    <ClCompile Include="FinalClear.cpp" />
     <ClCompile Include="Game.cpp" />
     <ClCompile Include="GameCamera.cpp" />
+    <ClCompile Include="GameClear.cpp" />
+    <ClCompile Include="GameOver.cpp" />
+    <ClCompile Include="GoalDoor.cpp" />
     <ClCompile Include="GoastEnemy.cpp" />
+    <ClCompile Include="HPBar.cpp" />
     <ClCompile Include="Jumpitem.cpp" />
+    <ClCompile Include="LifeManager.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="Player.cpp" />
+    <ClCompile Include="SecondClear.cpp" />
+    <ClCompile Include="SecondGame.cpp" />
+    <ClCompile Include="SecondGameClear.cpp" />
+    <ClCompile Include="SecondStage.cpp" />
     <ClCompile Include="stdafx.cpp">
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Preview|x64'">Create</PrecompiledHeader>
     </ClCompile>
     <ClCompile Include="system\system.cpp" />
+    <ClCompile Include="ThirdGame.cpp" />
+    <ClCompile Include="ThirdStage.cpp" />
+    <ClCompile Include="Title.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="BackGround.h" />
+    <ClInclude Include="BossEnemy.h" />
     <ClInclude Include="ClearStar.h" />
+    <ClInclude Include="Enemy2.h" />
+    <ClInclude Include="FinalClear.h" />
     <ClInclude Include="Game.h" />
     <ClInclude Include="GameCamera.h" />
+    <ClInclude Include="GameClear.h" />
+    <ClInclude Include="GameOver.h" />
+    <ClInclude Include="GoalDoor.h" />
     <ClInclude Include="GoastEnemy.h" />
+    <ClInclude Include="HPBar.h" />
     <ClInclude Include="Jumpitem.h" />
+    <ClInclude Include="LifeManager.h" />
     <ClInclude Include="Player.h" />
+    <ClInclude Include="SecondClear.h" />
+    <ClInclude Include="SecondGame.h" />
+    <ClInclude Include="SecondGameClear.h" />
+    <ClInclude Include="SecondStage.h" />
     <ClInclude Include="stdafx.h" />
     <ClInclude Include="system\system.h" />
+    <ClInclude Include="ThirdGame.h" />
+    <ClInclude Include="ThirdStage.h" />
+    <ClInclude Include="Title.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
